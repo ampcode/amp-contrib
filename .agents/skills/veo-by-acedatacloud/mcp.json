@@ -1,0 +1,18 @@
+{
+  "veo-ace": {
+    "url": "https://veo.mcp.acedata.cloud/mcp",
+    "headers": {
+      "Authorization": "Bearer ${ACEDATACLOUD_API_TOKEN}"
+    },
+    "includeTools": [
+      "veo_list_models",
+      "veo_list_actions",
+      "veo_get_prompt_guide",
+      "veo_text_to_video",
+      "veo_image_to_video",
+      "veo_get_1080p",
+      "veo_get_task",
+      "veo_get_tasks_batch"
+    ]
+  }
+}

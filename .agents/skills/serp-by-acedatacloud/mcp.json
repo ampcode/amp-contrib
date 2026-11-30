@@ -1,0 +1,21 @@
+{
+  "serp-ace": {
+    "url": "https://serp.mcp.acedata.cloud/mcp",
+    "headers": {
+      "Authorization": "Bearer ${ACEDATACLOUD_API_TOKEN}"
+    },
+    "includeTools": [
+      "serp_list_search_types",
+      "serp_list_countries",
+      "serp_list_languages",
+      "serp_list_time_ranges",
+      "serp_get_usage_guide",
+      "serp_google_search",
+      "serp_google_images",
+      "serp_google_news",
+      "serp_google_videos",
+      "serp_google_places",
+      "serp_google_maps"
+    ]
+  }
+}
