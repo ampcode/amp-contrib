@@ -1,0 +1,18 @@
+{
+  "wan-ace": {
+    "url": "https://wan.mcp.acedata.cloud/mcp",
+    "headers": {
+      "Authorization": "Bearer ${ACEDATACLOUD_API_TOKEN}"
+    },
+    "includeTools": [
+      "wan_list_models",
+      "wan_list_resolutions",
+      "wan_list_actions",
+      "wan_generate_video",
+      "wan_generate_video_from_image",
+      "wan_generate_video_all_in_one",
+      "wan_get_task",
+      "wan_get_tasks_batch"
+    ]
+  }
+}

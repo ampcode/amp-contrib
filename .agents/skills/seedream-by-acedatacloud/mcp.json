@@ -1,0 +1,17 @@
+{
+  "seedream-ace": {
+    "url": "https://seedream.mcp.acedata.cloud/mcp",
+    "headers": {
+      "Authorization": "Bearer ${ACEDATACLOUD_API_TOKEN}"
+    },
+    "includeTools": [
+      "seedream_list_models",
+      "seedream_list_sizes",
+      "seedream_generate_image",
+      "seedream_edit_image",
+      "seedream_decompose_image",
+      "seedream_get_task",
+      "seedream_get_tasks_batch"
+    ]
+  }
+}
