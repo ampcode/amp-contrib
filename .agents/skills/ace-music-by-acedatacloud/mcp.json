@@ -13,6 +13,9 @@
       "acemusic_upload_audio",
       "acemusic_cover_audio",
       "acemusic_mashup_audio",
+      "acemusic_upload_asset",
+      "acemusic_get_asset",
+      "acemusic_list_assets",
       "acemusic_get_task",
       "acemusic_get_tasks_batch",
       "acemusic_list_tasks"
