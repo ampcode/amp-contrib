@@ -1,14 +1,14 @@
 {
   "gpt-image-ace": {
-    "url": "https://openai.mcp.acedata.cloud/mcp",
+    "url": "https://gpt-image.mcp.acedata.cloud/mcp",
     "headers": {
       "Authorization": "Bearer ${ACEDATACLOUD_API_TOKEN}"
     },
     "includeTools": [
-      "openai_list_image_models",
-      "openai_generate_image",
-      "openai_edit_image",
-      "openai_get_task"
+      "gpt_image_list_models",
+      "gpt_image_generate",
+      "gpt_image_edit",
+      "gpt_image_get_task"
     ]
   }
 }
